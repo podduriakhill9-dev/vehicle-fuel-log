@@ -45,7 +45,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>🚗 Vehicle Fuel Log</h1>
+      <h1>Vehicle Fuel Log</h1>
 
       <input
         type="number"
@@ -83,6 +83,7 @@ function App() {
             </tr>
           ))}
         </tbody>
+        
       </table>
     </div>
   );
